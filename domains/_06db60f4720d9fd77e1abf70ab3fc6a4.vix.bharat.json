@@ -1,0 +1,9 @@
+{
+  "description": "AWS certificate check for vix.bharat.has-a.tech, so CloudFront can serve it over HTTPS.",
+  "owner": {
+    "username": "bharatpatel7"
+  },
+  "records": {
+    "CNAME": "_65bb9216a82dc32bf3a3311d0c28e971.wzccmgtwzk.acm-validations.aws"
+  }
+}
