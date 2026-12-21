@@ -1,0 +1,9 @@
+{
+  "description": "VIX spike forecast: a daily model that predicts next-day VIX jumps and scores itself in public. Hosted on AWS CloudFront.",
+  "owner": {
+    "username": "bharatpatel7"
+  },
+  "records": {
+    "CNAME": "dj8d84ai3u8vk.cloudfront.net"
+  }
+}
